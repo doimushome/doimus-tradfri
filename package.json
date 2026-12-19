@@ -1,0 +1,20 @@
+{
+  "name": "doimus-tradfri",
+  "version": "0.1.0",
+  "description": "Doimus plugin for IKEA TRADFRI smart lighting via gateway",
+  "license": "MIT",
+  "main": "index.js",
+  "doimus": {
+    "type": "native",
+    "test_action": "testConfig"
+  },
+  "dependencies": {
+    "node-tradfri-client": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doimushome/doimus-tradfri.git"
+  },
+  "bugs": "https://github.com/doimushome/doimus-tradfri/issues",
+  "homepage": "https://github.com/doimushome/doimus-tradfri#readme"
+}

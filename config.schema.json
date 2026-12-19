@@ -1,0 +1,24 @@
+{
+  "schema": {
+    "gatewayIp": {
+      "type": "string",
+      "title": "Gateway IP Address",
+      "placeholder": "192.168.1.50",
+      "description": "Leave empty to find the gateway automatically.",
+      "discover": {
+        "action": "discover",
+        "params": {},
+        "valueKey": "ip",
+        "labelKey": "name",
+        "hint": "Tap Scan to find your TRADFRI gateway on the network"
+      }
+    },
+    "securityCode": {
+      "type": "string",
+      "title": "Security Code",
+      "required": true,
+      "format": "password",
+      "description": "The code printed on the sticker under the gateway."
+    }
+  }
+}
