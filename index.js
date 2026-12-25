@@ -7,8 +7,7 @@ const devices = new Set();
 
 function extToState(light) {
   if (!light) return {};
-  const s = {};
-  s.on = light.onOff;
+  const s = { on: light.onOff };
   if (light.dimmer !== undefined) s.brightness = light.dimmer;
   if (light.colorTemperature !== undefined) s.color_temp = light.colorTemperature;
   if (light.hue !== undefined) s.hue = light.hue;
@@ -147,9 +146,7 @@ module.exports = {
     try {
       const discovered = await client.observeDevices();
       for (const device of discovered) {
-        if (device.lightList && device.lightList.length > 0) {
-          registerDevice(device);
-        }
+        if (device.lightList && device.lightList.length > 0) registerDevice(device);
       }
     } catch (err) {
       log("error", `Device discovery failed: ${err.message}`);
